@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>만주어 및 몽골어 표기 예시</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+
+    /* 만주어 및 몽골어 전통 세로쓰기 및 작은 글씨 스타일 */
+    .script-small {
+      font-size: 13px;
+      writing-mode: vertical-lr;
+      text-orientation: sideways;
+      height: 120px; /* 세로 글씨가 표시될 높이 */
+    }
+
+    header {
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 10px;
+    }
+
+    footer {
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 최상단: 만주어 (ISO 639-3 코드: mnc) -->
+  <header>
+    <p lang="mnc" class="script-small">ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ</p>
+  </header>
+
+  <!-- 본문 영역 -->
+  <main>
+    <p>여기에 본문 내용이 들어갑니다.</p>
+  </main>
+
+  <!-- 최하단: 몽골어 (ISO 639-1 코드: mn) -->
+  <footer>
+    <p lang="mn" class="script-small">ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ</p>
+  </footer>
+
+</body>
+</html>
